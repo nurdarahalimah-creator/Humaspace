@@ -1,0 +1,6 @@
+{
+  "name": "HUMASPACE",
+  "description": "Platform Manajemen Konten, Penjadwalan, Persetujuan, dan Monitoring Kehumasan Terpadu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
